@@ -1,0 +1,12 @@
+# data and large artefacts are not versioned
+data/
+figures/
+*.pkl
+*.npz
+*.db3
+weights/*.pt
+audit_blind/img/
+audit_blind/letters.json
+audit_blind/audit_blind.html
+__pycache__/
+*.pyc

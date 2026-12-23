@@ -1,0 +1,6 @@
+scene_id,session,bag,bag_clock_start,duration_s,n_samples,radar_sensor,majority_track_id,n_track_ids,majority_coco_class,fold
+0,Bangalore_Kurnool,rosbag2_2026_01_24-08_01_06,1769221868.6732683,27.7,277,24,2,9,2,2
+1,Bangalore_Kurnool,rosbag2_2026_01_24-08_06_09,1769222170.9171605,16.8,168,24,1,1,2,2
+2,Bangalore_Kurnool,rosbag2_2026_01_24-08_06_29,1769222189.3768115,26.5,265,24,7,6,7,2
+3,Bangalore_Kurnool,rosbag2_2026_01_24-08_07_28,1769222248.9188938,30.5,305,24,2,4,2,2
+4,Bangalore_Kurnool,rosbag2_2026_01_24-08_08_13,1769222297.210894,38.1,381,24,28,4,7,4

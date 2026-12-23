@@ -1,0 +1,9 @@
+# Python 3.10. Versions are those the results were produced with.
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.2
+matplotlib==3.5.1
+torch==2.2.2          # CUDA 12.1 build used; a GPU is recommended for the neural benchmarks (CPU works, slower)
+ultralytics==8.4.9    # YOLO + ByteTrack (stage 1 only)
+opencv-python==4.12.0.* # audit frame rendering only
+# Stage 1 and the audit frames also need ROS 2 Humble (rosbag2_py, rclpy, sensor_msgs, novatel_oem7_msgs); see README.
