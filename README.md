@@ -359,14 +359,4 @@ python3 src/make_pipeline_fig.py    python3 src/make_figs_sensor.py    python3 s
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-## 7. Notes and known limitations
 
-* The radar is a consistency check, not ground truth. The radar-LiDAR offset (about 3 m) is removed per recording, so agreement figures describe
-  consistency; agreement falls to about 53 % within 1 m at 50-80 m.
-* `Fused_Distance` is LiDAR range, not a bumper gap. COCO class labels are unreliable for Indian vehicles.
-* The camera data contain faces and licence plates. **[To complete before publishing: the anonymization applied to released camera data, licence, and citation.]**
-* The unblinded first audit (pipeline box shown) is not included; it was superseded by the blind audit.
-
-## 8. License and citation
-
-**[To complete: license for code and data, DOI of the data release, citation.]**
