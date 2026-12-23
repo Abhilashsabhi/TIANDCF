@@ -10,8 +10,7 @@ TIAND-CF (TiHAN-IITH Autonomous Navigation Dataset - Car-Following) is a single-
 5. supports a blind manual audit of lead-vehicle identity.
 
 > **Scope.** One driver; leads are cars, buses and trucks only (two-wheelers and auto-rickshaws are never leads); daytime
-> recordings; mostly non-critical following. The radar is a *consistency check*, not ground truth: absolute range accuracy is not
-> established. See the paper for limitations.
+> recordings; mostly non-critical following.
 
 You can reproduce the work at two depths:
 
@@ -31,11 +30,11 @@ released `CF_DATA_v2/` CSVs) is hosted on the IIT Hyderabad SharePoint:
 Download only what you need (see the tree in `DATA_ORGANIZATION.md`):
 
 * **Path B users** (CSV-only): the `CF_DATA_v2/` folder
-  (~8.6 MB, 371 scene CSVs + `manifest.csv`). *The Path B CSV release
-  will be made publicly available upon acceptance of the paper.*
+  (~8.6 MB, 371 scene CSVs + `manifest.csv`).
 * **Path A users** (full reproduction): `CF_scenarios/` (raw ROS 2
   bags, ~1.9 TB) and, optionally, the pre-computed `raw_extract/`
-  cache (~660 MB) and the stage-2/3 pickles.
+  cache (~660 MB) and the stage-2/3 pickles.  *The Path A  release
+  will be made publicly available upon acceptance of the paper.*
 
 Set the environment variables (see Section 3) to point at the
 downloaded folders before running any script.
